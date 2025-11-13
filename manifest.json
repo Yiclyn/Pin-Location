@@ -1,0 +1,33 @@
+{
+  "manifest_version": 3,
+  "name": "位置钉 (Pin Location)",
+  "version": "1.0",
+  "description": "选择一段文字，钉下一个位置，方便随时返回。",
+  "icons": {
+    "16": "icons/pin16.png",
+    "48": "icons/pin48.png",
+    "128": "icons/pin128.png"
+  },
+  "action": {
+    "default_title": "返回钉子",
+    "default_popup": "popup.html"
+  },
+  "permissions": [
+    "storage",
+    "activeTab",
+    "scripting",
+    "contextMenus"
+  ],
+  "host_permissions": [
+    "<all_urls>"
+  ],
+  "background": {                 
+    "service_worker": "background.js"
+  },
+  "content_scripts": [
+    {
+      "matches": ["<all_urls>"],
+      "js": ["content.js"]
+    }
+  ]
+}

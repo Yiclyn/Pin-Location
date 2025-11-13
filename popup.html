@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>位置钉</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            min-width: 200px;
+            padding: 10px;
+            margin: 0;
+            text-align: center;
+        }
+        h3 {
+            color: #333;
+            font-size: 16px;
+            margin-bottom: 15px;
+        }
+        #returnPin {
+            background-color: #4CAF50; /* 绿色 */
+            color: white;
+            padding: 10px 15px;
+            border: none;
+            border-radius: 4px;
+            cursor: pointer;
+            font-size: 14px;
+            transition: background-color 0.3s;
+        }
+        #returnPin:hover {
+            background-color: #45a049;
+        }
+        #statusMessage {
+            margin-top: 15px;
+            font-size: 12px;
+            color: #666;
+            min-height: 15px;
+        }
+    </style>
+</head>
+<body>
+    <h3>位置钉控制台</h3>
+    
+    <button id="returnPin">
+        🔙 返回到钉子位置
+    </button>
+    
+    <div id="statusMessage"></div>
+
+    <script src="popup.js"></script>
+</body>
+</html>
